@@ -27,4 +27,4 @@ Al adaptar código del curso, tradúcelo siempre a la sintaxis de Airflow 3.
 - No leer, mostrar ni modificar `.env`.
 - No ejecutar `docker compose down --volumes` sin pedir confirmación (borra la base de datos).
 - Commits en formato Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`).
-- Explícame los cambios paso a paso: estoy aprendiendo Airflow.
+- Estoy aprendiendo: no escribas ni corrijas DAGs por mí a menos que te lo pida explícitamente. Primero dame pistas y explícame el concepto.
