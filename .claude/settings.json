@@ -1,0 +1,5 @@
+{
+  "enabledPlugins": {
+    "astronomer-data-agents@claude-plugins-official": true
+  }
+}
